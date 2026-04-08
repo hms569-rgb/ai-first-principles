@@ -1,11 +1,11 @@
 # 🧠 AI First Principles — Personal Reference Project
 
 A living sandbox covering the math, CS theory, and systems thinking behind modern AI.
-Open it whenever you're discussing AI — run any module to see concepts in action.
+Open it  run any module to see concepts in action.
 
 ---
 
-## ⚡ Setup (do this once)
+## ⚡ Setup 
 
 ```bash
 # 1. Clone / open this folder in VS Code
@@ -34,15 +34,15 @@ python main.py
 
 ### Run a specific topic
 ```bash
-python main.py --topic linalg        # Linear algebra & eigenvalues
-python main.py --topic backprop      # Manual backpropagation
-python main.py --topic info          # Entropy & KL-Divergence
-python main.py --topic optimizers    # SGD vs Adam vs Lion
-python main.py --topic scaling       # Chinchilla scaling laws
-python main.py --topic attention     # Attention complexity
-python main.py --topic feedback      # Bias feedback loop
-python main.py --topic cot           # Chain-of-Thought prompting
-python main.py --topic metrics       # Metric misalignment
+python main.py         # Linear algebra & eigenvalues
+python main.py      # Manual backpropagation
+python main.py          # Entropy & KL-Divergence
+python main.py     # SGD vs Adam vs Lion
+python main.py      # Chinchilla scaling laws
+python main.py      # Attention complexity
+python main.py      # Bias feedback loop
+python main.py       # Chain-of-Thought prompting
+python main.py       # Metric misalignment
 ```
 
 ### Run a file directly
